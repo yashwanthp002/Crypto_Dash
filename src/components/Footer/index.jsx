@@ -35,6 +35,15 @@ const Footer = () => {
           </div>
         </div>
 
+        {/* Deployment Links */}
+        <div className="footer-section">
+          <h2 className="footer-title">Deploy</h2>
+          <ul className="footer-links">
+            <li><a href="#deploy-mock">deploy(mock)</a></li>
+            <li><a href="#deploy-main">deploy(main)</a></li>
+          </ul>
+        </div>
+
       </div>
 
       {/* Bottom */}
