@@ -1,0 +1,57 @@
+.ecosystem {
+  background-color: #000;
+  color: #fff;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.ecosystem-title {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+/* Container */
+.ecosystem-container {
+  width: 90%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Card */
+.ecosystem-card {
+  background-color: #111;
+  padding: 25px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.ecosystem-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image */
+.ecosystem-image {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+/* Title */
+.ecosystem-card-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+/* Description */
+.ecosystem-description {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* 📱 Responsive */
+@media screen and (max-width: 768px) {
+  .ecosystem-container {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,105 @@
+.hero {
+  background-color: #000;
+  color: #fff;
+  padding: 60px 0;
+}
+
+.hero-content {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Text */
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-title {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.hero-description {
+  font-size: 16px;
+  color: #ccc;
+  margin-bottom: 25px;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.primary-btn {
+  background-color: #00ffa3;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.secondary-btn {
+  background: transparent;
+  border: 1px solid #00ffa3;
+  color: #00ffa3;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Image */
+.hero-image img {
+  width: 400px;
+  max-width: 100%;
+}
+
+/* 🔥 Stats */
+.stats-container {
+  width: 90%;
+  margin: 40px auto 0;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.stat-card {
+  background-color: #111;
+  padding: 20px;
+  border-radius: 8px;
+  width: 150px;
+}
+
+.stat-value {
+  color: #00ffa3;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* 📱 Responsive */
+@media screen and (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .stats-container {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+}

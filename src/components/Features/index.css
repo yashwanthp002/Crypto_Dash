@@ -1,0 +1,57 @@
+.features {
+  background-color: #000;
+  color: #fff;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.features-title {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+/* Container */
+.features-container {
+  width: 90%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Card */
+.feature-card {
+  background-color: #111;
+  padding: 25px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Icon */
+.feature-icon {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+/* Title */
+.feature-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+/* Description */
+.feature-description {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* 📱 Responsive */
+@media screen and (max-width: 768px) {
+  .features-container {
+    grid-template-columns: 1fr;
+  }
+}
